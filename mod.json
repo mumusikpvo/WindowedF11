@@ -1,0 +1,35 @@
+
+{
+  "geode": "6.1.0",
+  "gd": {
+    "win": "2.2091"
+  },
+  "id": "mumus.windowedf11",
+  "name": "Windowed F11",
+  "version": "v1.0.0",
+  "developer": "Mumus Pvo",
+  "description": "Switch between true fullscreen and a large windowed mode by pressing F11.",
+  "dependencies": {
+    "mat.max-window": {
+        "version": ">=1.0.7",
+        "importance": "recommended"
+    }
+},
+  "settings": {
+    "toggle-window": {
+      "name": "Toggle fullscreen / windowed",
+      "description": "Press F11 to switch between fullscreen and a large window.",
+      "type": "keybind",
+      "default": "F11",
+      "category": "universal"
+    },
+    "window-scale": {
+      "name": "Window size (% of screen)",
+      "description": "Size of the window relative to the monitor's work area.",
+      "type": "int",
+      "default": 90,
+      "min": 50,
+      "max": 98
+    }
+  }
+}
